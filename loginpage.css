@@ -1,0 +1,170 @@
+:root{
+    --logo-color: #87676F66;
+    --button-color: #C80000;
+    --overlay-color: linear-gradient(360deg, #141414 27.57%, rgba(0, 0, 0, 0) 65.64%);
+    --line-border: 0.4px solid rgba(255, 255, 255, 0.25);
+
+    --logo-font-color: #CED1D3;
+    --font-color: #F2EBE3;
+
+    --light-weight: 400;
+    --neutral-weight: 600;
+    --heavy-weight: 700;
+
+    --para-family: "Mulish", sans-serif;
+    --para-size: 18px;
+
+    --button-blur: blur(5.169877052307129px)
+;
+
+    
+}
+:root {
+  --bg-img: url("images/background\ image\ desktop.svg");
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: var(--para-family);
+}
+
+body{
+    background-color: black;
+    background-image: var(--overlay-color) ,var(--bg-img);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+    overflow-x: hidden;
+    min-height: 100vh;
+    color: white;
+    padding: 30px 0;
+}
+
+
+.form{
+    background-color: #F5F5F6;
+    width: 750px;
+    height: 600px;
+    padding: 30px;
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    border-radius: 12px;
+    color: #141414;
+}
+
+.choice{
+    display: flex;
+    background-color: white;
+    width: 347px;
+    max-width: max-content;
+    border-radius: 30px;
+
+    
+}
+.login , .signup{
+    border-radius: 30px;
+    padding: 7px 40px;
+    text-align: center;
+    
+}
+
+.login{
+    background: linear-gradient(90deg, rgba(162, 44, 93, 0.95) 41.94%, rgba(200, 0, 0, 0.75) 100%);
+    color: white;
+}
+
+.agree{
+    margin-top: auto;
+
+}
+
+.continue{
+    background: var(--button-color);
+    color: white;
+    border: 0;
+    border-radius: 20px;
+    backdrop-filter: var(--button-blur);
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    gap: 10px;
+    padding-inline: 180px;
+    padding-block: 10px;
+    margin-top: 15px;
+}
+
+footer{
+    justify-self: end;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    padding: 50px;
+}
+
+.reglang-select{
+    align-self: start;
+    width: 190px;
+}
+
+.reglang-select > select{
+    background-color: transparent;
+    border: 0;
+}
+
+.lang-select{
+    width: 94px;
+}
+
+.region-select{
+    width: 60px;
+}
+
+.copyright{
+    font-size: .5rem;
+    font-weight: var(--light-weight);
+}
+
+hr{
+    width: 800px;
+    height: 0;
+    border: var(--line-border);
+}
+
+.document-links{
+    display: flex;
+    width: 377px;
+    justify-content: space-between;
+    align-self: center;
+    color: white;
+}
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+}
+
+.input-container input{
+    padding: 12px;
+    border-radius: 8px;
+    width: 350px;
+    border: 0;
+    background-color: #E5E6E8;
+}
+
